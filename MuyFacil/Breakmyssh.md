@@ -1,10 +1,10 @@
 Encendemos la máquina
 
-<img src="./media/image.png" style="width:6.26042in;height:1.40625in" />
+<img src="./media/Breakmyssh_img/image9.png" style="width:6.26042in;height:1.40625in" />
 
 Escaneamos puertos y versiones de los servicios activos
 
-<img src="./media/image2.png"
+<img src="./media/Breakmyssh_img/image10.png"
 style="width:6.26042in;height:1.58333in" />
 
 Vemos que solo tiene el puerto 22 abierto, no hay página web de donde
@@ -20,6 +20,6 @@ acceso hubiéramos tenido que descargar el exploit, usarlo, sacar un
 usuario, crackear su contraseña, conectarnos y escalar privilegios hasta
 llegar a root.
 
-<img src="./media/image4.png" style="width:6.26042in;height:2.875in" />
+<img src="./media/Breakmyssh_img/image11.png" style="width:6.26042in;height:2.875in" />
 
 Y así tan simple ya hemos comprometido la máquina.
