@@ -43,7 +43,7 @@ cambiar a russoski, podemos usar vim como root, pues ahora con ayuda de
 privilegios.
 
 <img src="./media/Obsession_img/image9.png"
-style="width:6.26042in;height:1.27083in" /><img src="./media/imagea.png"
+style="width:6.26042in;height:1.27083in" /><img src="./media/Obsession_img/imagea.png"
 style="width:6.13627in;height:1.77108in" />
 
 Y ya tenemos permisos de root y la máquina comprometida.
